@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.tsx'],theme:{extend:{colors:{ivory:'#F5F0E3',ink:'#25262A',gold:'#A68A4B',deep:'#6F5A2B'},fontFamily:{display:['Newsreader','Georgia','serif'],sans:['"Instrument Sans"','system-ui','sans-serif']}}}}
